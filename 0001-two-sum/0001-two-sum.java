@@ -1,14 +1,13 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
-        int[] solution=new int[2];
-        for(int i=0;i<nums.length;i++){
-            for(int j=i+1;j<nums.length;j++){
-                if(nums[i]+nums[j]==target){
-                    solution[0]=i;
-                    solution[1]=j;
-                }
+        HashMap <Integer,Integer> hash=new HashMap<>();
+        for(int num=0;num<nums.length;num++){
+            int complement=target-nums[num];
+            if (hash.containsKey(complement)){
+                return new int[] {hash.get(complement),num};
             }
+            hash.put(nums[num],num);
         }
-        return solution;
+        return new int[] {};
     }
 }
