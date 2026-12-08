@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/girubakharanv/DSA/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0219-contains-duplicate-ii](https://github.com/girubakharanv/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/girubakharanv/DSA/tree/master/0242-valid-anagram) |
@@ -24,6 +25,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/girubakharanv/DSA/tree/master/0242-valid-anagram) |
 ## Sorting
@@ -56,4 +58,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/girubakharanv/DSA/tree/master/0347-top-k-frequent-elements) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
