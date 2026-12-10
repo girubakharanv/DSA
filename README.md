@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/girubakharanv/DSA/tree/master/0001-two-sum) |
+| [0041-first-missing-positive](https://github.com/girubakharanv/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/girubakharanv/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/girubakharanv/DSA/tree/master/0219-contains-duplicate-ii) |
@@ -16,6 +17,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/girubakharanv/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
+| [0041-first-missing-positive](https://github.com/girubakharanv/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/girubakharanv/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0219-contains-duplicate-ii](https://github.com/girubakharanv/DSA/tree/master/0219-contains-duplicate-ii) |
