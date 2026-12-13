@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/girubakharanv/DSA/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/girubakharanv/DSA/tree/master/0014-longest-common-prefix) |
 | [0041-first-missing-positive](https://github.com/girubakharanv/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/girubakharanv/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -33,6 +34,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/girubakharanv/DSA/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/girubakharanv/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/girubakharanv/DSA/tree/master/0242-valid-anagram) |
 | [0953-verifying-an-alien-dictionary](https://github.com/girubakharanv/DSA/tree/master/0953-verifying-an-alien-dictionary) |
@@ -78,4 +80,8 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/girubakharanv/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/girubakharanv/DSA/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
