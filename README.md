@@ -77,6 +77,7 @@
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/girubakharanv/DSA/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/girubakharanv/DSA/tree/master/0013-roman-to-integer) |
 ## Union-Find
 |  |
@@ -90,4 +91,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/girubakharanv/DSA/tree/master/0014-longest-common-prefix) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/girubakharanv/DSA/tree/master/0002-add-two-numbers) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/girubakharanv/DSA/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
